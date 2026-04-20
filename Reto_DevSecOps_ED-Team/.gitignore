@@ -1,0 +1,13 @@
+# Ignorar archivos basura de sistema
+__MACOSX/
+.DS_Store
+Thumbs.db
+
+# Ignorar secretos y configuraciones locales
+.env
+*.pem
+*.key
+
+# Ignorar carpetas de dependencias
+node_modules/
+__pycache__/
